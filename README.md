@@ -1,9 +1,9 @@
-# 👋 Hi, I'm Alisha
+# Hi, I'm Alisha
 
 ## As a fresher, I'm passionate about exploring innovative tech solutions and constantly learning new skills.
 --- 
 
-📚 I'm constantly enhancing my skills in programming languages like C++, Java, and SQL, and diving into the world of AI algorithms.
+ I'm constantly enhancing my skills in programming languages like C++, Java, and SQL, and diving into the world of AI algorithms.
 
 📫 **How to reach me:**
 - Email: [attaralisha29@gmail.com](mailto:attaralisha29@gmail.com)
