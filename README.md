@@ -1,6 +1,7 @@
-# Hi, I'm Alisha
+# Hii, I'm Alisha
 
-## As a fresher, I'm passionate about exploring innovative tech solutions and constantly learning new skills.
+
+## A Computer Science and Engineering graduate specializing in Artificial Intelligence, passionate about programming, technology and exploring innovative ideas.
 --- 
 
  I'm constantly enhancing my skills in programming languages like C++, Java, and SQL, and diving into the world of AI algorithms.
