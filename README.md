@@ -1,6 +1,5 @@
 # Hii, I'm Alisha
 
-
 ## A Computer Science and Engineering graduate specializing in Artificial Intelligence, passionate about programming, technology and exploring innovative ideas.
 --- 
 
